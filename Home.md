@@ -1,7 +1,7 @@
 # Welcome to the meta-compulab-csom wiki!
 
-## `Branch ~ Machine` compatibility table
-|BRN:MCH|`cl-som-imx6ul`|`cl-som-imx6`|`cm-fx6-evk`|`cl-som-imx7`|
+## `Branch ~ Machine` compatibility matrix
+|BRN:v~MCH:>|`cl-som-imx6ul`|`cl-som-imx6`|`cm-fx6-evk`|`cl-som-imx7`|
 |-|-|-|-|-|
 |`Kroghot`||x|x||
 |`Morty`|x|x|x|x|
