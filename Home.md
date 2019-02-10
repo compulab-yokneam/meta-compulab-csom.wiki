@@ -34,3 +34,11 @@
 |`fsl-image-gui`|`export IMAGE=fsl-image-gui`|
 |`fsl-image-qt5`|`export IMAGE=fsl-image-qt5`|
 |`compulab-eval-image-xfce`|`export IMAGE=compulab-eval-image-xfce`|
+
+## Image~DISTRO dependency
+
+|Image:v~BACKEND(distro):>|`fb`|`x11`|`wayland`|`xwayland`|
+|-|-|-|-|-|
+|`fsl-image-gui`|x|x|x|x|
+|`fsl-image-qt5`|x|x|x|x|
+|`compulab-eval-image-xfce`||x|||
